@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ThemeToggle } from "./ThemeToggle";
 
 export default function Navigation() {
   const pathname = usePathname();
@@ -32,6 +33,7 @@ export default function Navigation() {
               Blog
             </Link>
           </div>
+          <ThemeToggle />
         </div>
       </div>
     </nav>
